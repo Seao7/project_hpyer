@@ -3,10 +3,10 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hpyer"  
+name = "hspec"  
 version = "0.1.0"
 authors = [
-  { name="Satyam", email="lmcsatyam@gmail.com" },
+  { name="Seao7", email="lmcsatyam@gmail.com" },
 ]
 description = "A Python library for hyperspectral data analysis."
 readme = "README.md"
@@ -24,4 +24,4 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your_username/hpyer_project"
+Homepage = "https://github.com/Seao7/project_hspec"
